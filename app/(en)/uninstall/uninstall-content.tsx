@@ -22,6 +22,11 @@ const ENTRY = {
   bug: "entry.1611518770", // paragraph: "What is not working properly?"
   feature: "entry.1989106553", // paragraph: "Any feature you'd want us to build"
   email: "entry.1449538150", // short text
+  // Never shown to users: filled from the extension's uninstall link (`uid`,
+  // `v`) so each response can be matched to its row in the analytics sheet's
+  // Uninstalls tab and split by extension version.
+  userId: "entry.1347013990", // short text: "User ID"
+  version: "entry.51658440", // short text: "Extension Version"
 } as const;
 
 // Logs the extension's uninstall redirect (uid, version, …) to the analytics sheet.
@@ -124,6 +129,11 @@ function buildBody(s: Snapshot): string {
   if (detail && r.followup === "platform") p.append(ENTRY.feature, `Platform request: ${detail}`);
   if (s.howLong) p.append(ENTRY.howLong, s.howLong);
   if (s.email.trim()) p.append(ENTRY.email, s.email.trim());
+  const page = new URLSearchParams(window.location.search);
+  const uid = page.get("uid");
+  const version = page.get("v");
+  if (uid) p.append(ENTRY.userId, uid);
+  if (version) p.append(ENTRY.version, version);
   return p.toString();
 }
 
