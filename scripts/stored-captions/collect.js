@@ -13,17 +13,17 @@
 // translates ROOT into each and the file is saved under the Funlingo code.
 // COPY: Funlingo languages whose code the extension does not match to the
 // video's track (he/iw, nb/no, mo/ro); their file is that human track.
-// For a video other than MMmOLN5zBLY, compute all three with plan.mjs and set
-// window.__storedCaptionsConfig to its output before running this; without it
-// the lists are MMmOLN5zBLY's (2026-12-07). YouTube answers a long run of
-// translations with 429 for an hour or so: run the languages a run lost again
-// later, with translate set to just those and copy to {}, and give split.mjs
-// both files.
+// Compute all three for the video with plan.mjs and set
+// window.__storedCaptionsConfig to its output before running this. YouTube
+// answers a long run of translations with 429 for an hour or so: run the
+// languages a run lost again later, with translate set to just those and copy
+// to {}, and give split.mjs both files.
 (async () => {
-  const config = window.__storedCaptionsConfig || {};
-  const TRANSLATE = config.translate || Object.fromEntries(['af', 'am', 'az', 'be', 'bn', 'br', 'bs', 'co', 'cy', 'da', 'eo', 'et', 'eu', 'fi', 'fil', 'fo', 'fy', 'ga', 'gd', 'gn', 'gu', 'ha', 'haw', 'hi', 'is', 'ka', 'kk', 'km', 'kn', 'ky', 'la', 'ln', 'lo', 'lt', 'lv', 'mk', 'ml', 'mn', 'mr', 'mt', 'ne', 'oc', 'om', 'or', 'pa', 'ps', 'qu', 'sd', 'si', 'sk', 'sl', 'sn', 'so', 'sq', 'st', 'su', 'sw', 'ta', 'te', 'tg', 'ti', 'tk', 'to', 'tt', 'ug', 'ur', 'xh', 'yi', 'yo', 'zu'].map((code) => [code, code]));
-  const COPY = config.copy || { he: 'iw', nb: 'no', mo: 'ro' };
-  const ROOT = config.root || 'en';
+  const config = window.__storedCaptionsConfig;
+  if (!config?.root || !config.translate) throw new Error("Set window.__storedCaptionsConfig to plan.mjs's output first");
+  const TRANSLATE = config.translate;
+  const COPY = config.copy || {};
+  const ROOT = config.root;
   // Pause between requests; YouTube answers too many translations in a row
   // with 429 for a while.
   const DELAY_MS = config.delayMs || 300;
