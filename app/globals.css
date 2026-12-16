@@ -1140,3 +1140,159 @@ html {
   box-shadow: 0 30px 70px -30px rgba(150, 20, 140, .45);
 }
 @media (prefers-reduced-motion: reduce) { .fnl-blogcard:hover { transform: none; } }
+
+/* ── Blog: "In this article" contents (TableOfContents.tsx) ────────────────
+   Collapsed by default at the top of every post, h2s only. Quiet surface
+   card on the theme tokens so it works in light and dark. */
+.fnl-toc {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.fnl-toc-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  font: inherit;
+}
+.fnl-toc-toggle:focus-visible { outline: 2px solid var(--pink); outline-offset: -2px; border-radius: 16px; }
+.fnl-toc-label { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 1.4; }
+.fnl-toc-title { font-weight: 700; color: var(--text); }
+.fnl-toc-dot, .fnl-toc-count { color: var(--text-dim); font-weight: 500; }
+.fnl-toc-chevron { width: 18px; height: 18px; flex-shrink: 0; color: var(--text-dim); transition: transform .2s ease; }
+.fnl-toc-chevron[data-open] { transform: rotate(180deg); }
+.fnl-toc-toggle:hover .fnl-toc-chevron { color: var(--pink); }
+.fnl-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 6px 8px 10px;
+  border-top: 1px solid var(--border);
+}
+.fnl-toc-list a {
+  display: flex;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text-dim);
+  text-decoration: none;
+  background-image: none;
+  transition: background-color .15s ease, color .15s ease;
+}
+.fnl-toc-list a:hover { background-color: var(--pink-soft); color: var(--text); }
+.fnl-toc-list a:focus-visible { outline: 2px solid var(--pink); outline-offset: -2px; }
+.fnl-toc-num {
+  flex-shrink: 0;
+  min-width: 1.6em;
+  padding-top: 1px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim2);
+}
+.fnl-toc-list a:hover .fnl-toc-num { color: var(--pink); }
+@media (prefers-reduced-motion: reduce) { .fnl-toc-chevron { transition: none; } }
+
+/* ── Blog: sticky install card (InstallCard.tsx) ──────────────────────────
+   Lives in the right gutter beside the 768px (max-w-3xl) article column.
+   Card is 220px; it needs 220px + 12px gap + 12px edge = 244px of gutter,
+   i.e. a layout viewport of 768 + 2*244 = 1256px. The media query counts
+   the scrollbar (up to ~17px), so it starts at 1272px (a 1280 laptop gets
+   it). Below that it is not shown at all. The gap to the column (whose text
+   is a further 24px in) grows with the gutter, capped at 56px. */
+.fnl-installcard { display: none; }
+@media (min-width: 1272px) {
+  .fnl-installcard {
+    display: block;
+    position: fixed;
+    top: 104px;
+    left: calc(50% + 384px + clamp(12px, (50% - 604px) / 2, 56px));
+    width: 220px;
+    z-index: 40;
+    padding: 14px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: 0 18px 40px -28px rgba(120, 20, 120, .45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease, visibility 0s linear .3s;
+  }
+  .fnl-installcard[data-show] {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .3s ease, visibility 0s;
+  }
+}
+.fnl-installcard-kicker {
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+.fnl-installcard-demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  height: 74px;
+  padding: 0 8px 9px;
+  border-radius: 10px;
+  background:
+    radial-gradient(120% 90% at 30% 0%, rgba(200, 31, 212, .35), transparent 60%),
+    linear-gradient(160deg, #2a1640, #0f0817);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+}
+.fnl-installcard-sub {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, .55);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #fff;
+  white-space: nowrap;
+}
+.fnl-installcard-sub--tr { color: #ffd66b; }
+.fnl-installcard-line {
+  margin: 12px 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text);
+  text-wrap: balance;
+}
+.fnl-installcard-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 8px;
+  border-radius: 12px;
+  background: var(--grad);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  box-shadow: 0 10px 22px -12px rgba(200, 31, 212, .7);
+  transition: filter .15s ease;
+}
+.fnl-installcard-btn:hover { filter: brightness(1.08); color: #fff; }
+.fnl-installcard-btn:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .fnl-installcard, .fnl-installcard[data-show] { transition: none; }
+}
