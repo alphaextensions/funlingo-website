@@ -5,21 +5,27 @@ import { usePathname } from "next/navigation";
 import { STORE_URL, GoogleGlyph } from "@/app/_components/cta";
 import { blogLocale, postSlug, type BlogLocale } from "./blogLocale";
 
-const COPY: Record<BlogLocale, { kicker: string; line: string; cta: string }> = {
+const COPY: Record<
+  BlogLocale,
+  { kicker: string; line: string; cta: string; demo: [string, string] }
+> = {
   en: {
     kicker: "Funlingo for Chrome",
     line: "Dual subtitles on Netflix, YouTube and Prime Video.",
     cta: "Add to Chrome — free",
+    demo: ["¿Nos vemos mañana?", "See you tomorrow?"],
   },
   "zh-CN": {
     kicker: "Funlingo Chrome 扩展",
     line: "在 Netflix、YouTube 和 Prime Video 上看双语字幕。",
     cta: "免费添加到 Chrome",
+    demo: ["See you tomorrow?", "明天见？"],
   },
   "zh-TW": {
     kicker: "Funlingo Chrome 擴充功能",
     line: "在 Netflix、YouTube 和 Prime Video 上看雙語字幕。",
     cta: "免費加到 Chrome",
+    demo: ["See you tomorrow?", "明天見？"],
   },
 };
 
@@ -106,8 +112,8 @@ export default function InstallCard() {
     >
       <p className="fnl-installcard-kicker">{t.kicker}</p>
       <div className="fnl-installcard-demo" aria-hidden="true">
-        <span className="fnl-installcard-sub">¿Nos vemos mañana?</span>
-        <span className="fnl-installcard-sub fnl-installcard-sub--tr">See you tomorrow?</span>
+        <span className="fnl-installcard-sub">{t.demo[0]}</span>
+        <span className="fnl-installcard-sub fnl-installcard-sub--tr">{t.demo[1]}</span>
       </div>
       <p className="fnl-installcard-line">{t.line}</p>
       <a
