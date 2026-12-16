@@ -1296,3 +1296,7 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .fnl-installcard, .fnl-installcard[data-show] { transition: none; }
 }
+
+/* Match the post title (h1) font; the install button matches the header CTA. */
+.fnl-toc, .fnl-installcard { font-family: var(--heading-h1-font-family); }
+.fnl-installcard-btn { font-family: "Poppins", var(--heading-h1-font-family); }
