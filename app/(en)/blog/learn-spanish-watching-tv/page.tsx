@@ -3,11 +3,11 @@ import LearnSpanishWatchingTvContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Learn Spanish Watching TV: Best Shows, Tools & Daily Routine (2026)",
-  description: "Learn Spanish by watching TV shows on Netflix, Amazon Prime, and YouTube. Best Spanish shows by level, how to use dual subtitles, a 15-minute daily routine, and common beginner mistakes.",
+  title: { absolute: "Learn Spanish by Watching TV: Best Shows by Level (2026)" },
+  description: "The best Spanish TV shows on Netflix, Prime Video and YouTube by level, how to use dual subtitles, and a 15-minute daily routine that works.",
   keywords: "learn spanish watching tv, learn spanish tv shows, spanish shows to learn spanish, learn spanish netflix, learn spanish amazon prime, dual subtitles spanish",
   alternates: { canonical: "/blog/learn-spanish-watching-tv" },
-  openGraph: { images: ["/og-image.jpg"], title: "Learn Spanish Watching TV: Best Shows, Tools & Daily Routine (2026)", description: "Learn Spanish by watching TV shows on Netflix, Amazon Prime, and YouTube. Best Spanish shows by level, how to use dual subtitles, a 15-minute daily routine, and common beginner mistakes.", type: "article", url: "/blog/learn-spanish-watching-tv" },
+  openGraph: { images: ["/og-image.jpg"], title: "Learn Spanish by Watching TV: Best Shows by Level (2026)", description: "The best Spanish TV shows on Netflix, Prime Video and YouTube by level, how to use dual subtitles, and a 15-minute daily routine that works.", type: "article", url: "/blog/learn-spanish-watching-tv" },
 };
 
 const articleSchema = { "@context": "https://schema.org", "@type": "Article", "headline": "Learn Spanish Watching TV: Best Shows, Tools & Daily Routine (2026)", "description": "Learn Spanish by watching TV shows on Netflix, Amazon Prime, and YouTube. Best Spanish shows by level, how to use dual subtitles, a 15-minute daily routine, and common beginner mistakes.", "author": { "@type": "Organization", "name": "Funlingo Team" }, "datePublished": "2026-04-18", "dateModified": "2026-04-18", "image": "https://getfunlingo.com/og-image.jpg", "publisher": { "@type": "Organization", "name": "Funlingo", "logo": { "@type": "ImageObject", "url": "https://getfunlingo.com/logo.png" } } };
