@@ -3,7 +3,7 @@ import LanguageReactorVsTrancyContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Language Reactor vs Trancy (2026): Price, Features, Verdict" },
+  title: { absolute: "Language Reactor vs Trancy (2027): Price, Features, Verdict" },
   description: "Language Reactor or Trancy? Price, platforms, dual subtitles, vocabulary tools and AI features compared side by side, plus a free option.",
   keywords: "language reactor vs trancy, language reactor review, trancy review, language reactor alternative, trancy alternative, dual subtitle extension comparison, language learning chrome extension 2026",
   alternates: {
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "Language Reactor vs Trancy (2026): Price, Features, Verdict",
+    title: "Language Reactor vs Trancy (2027): Price, Features, Verdict",
     description: "Language Reactor or Trancy? Price, platforms, dual subtitles, vocabulary tools and AI features compared side by side, plus a free option.",
     type: "article",
     url: "/blog/language-reactor-vs-trancy",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Language Reactor vs Trancy (2026): Price, Features, Verdict",
+  "headline": "Language Reactor vs Trancy (2027): Price, Features, Verdict",
   "description": "Detailed comparison of Language Reactor vs Trancy in 2026. We compare pricing, features, platform support, dual subtitles, vocabulary tools, and AI grammar to help you choose the best language learning extension.",
   "author": { "@type": "Organization", "name": "Funlingo Team" },
   "datePublished": "2026-03-20",
@@ -43,7 +43,7 @@ const faqSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/language-reactor-vs-trancy" title={"Language Reactor vs Trancy (2026): Price, Features, Verdict"} />
+      <BreadcrumbSchema slug="/blog/language-reactor-vs-trancy" title={"Language Reactor vs Trancy (2027): Price, Features, Verdict"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <LanguageReactorVsTrancyContent />

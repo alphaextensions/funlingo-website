@@ -3,11 +3,11 @@ import AitalkReviewContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: { absolute: "AiTalk Review (2026): Is It Worth $11.99 a Month?" },
+  title: { absolute: "AiTalk Review (2027): Is It Worth $11.99 a Month?" },
   description: "We tested AiTalk across several languages: grammar corrections work well, tonal pronunciation scoring doesn't. Price, pros, cons and who it's for.",
   keywords: "aitalk, aitalk review, aitalk language learning, ai language practice tool, aitalk vs chatgpt, trancy aitalk, ai conversation practice, language learning ai tool 2026, funlingo vs aitalk, ai speaking practice",
   alternates: { canonical: "/blog/aitalk-review" },
-  openGraph: { images: ["/og-image.jpg"], title: "AiTalk Review (2026): Is It Worth $11.99 a Month?", description: "We tested AiTalk across several languages: grammar corrections work well, tonal pronunciation scoring doesn't. Price, pros, cons and who it's for.", type: "article", url: "/blog/aitalk-review" },
+  openGraph: { images: ["/og-image.jpg"], title: "AiTalk Review (2027): Is It Worth $11.99 a Month?", description: "We tested AiTalk across several languages: grammar corrections work well, tonal pronunciation scoring doesn't. Price, pros, cons and who it's for.", type: "article", url: "/blog/aitalk-review" },
 };
 
 const articleSchema = { "@context": "https://schema.org", "@type": "Article", "headline": "AiTalk Review (2026): Is It Worth $11.99/Month? Honest Test Results", "description": "We tested AiTalk for several weeks across multiple languages. Here's our honest review: what works, what doesn't, and whether it's worth the $11.99/mo Trancy Pro price tag.", "author": { "@type": "Organization", "name": "Funlingo Team" }, "datePublished": "2026-03-21", "dateModified": "2026-03-21", "image": "https://getfunlingo.com/og-image.jpg", "publisher": { "@type": "Organization", "name": "Funlingo", "logo": { "@type": "ImageObject", "url": "https://getfunlingo.com/logo.png" } } };
