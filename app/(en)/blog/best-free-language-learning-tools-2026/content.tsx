@@ -290,9 +290,9 @@ export default function BestFreeToolsContent() {
           <p className="text-[var(--text-dim)] mb-6">The free stack above works for any language. But some languages have specific free resources worth highlighting. We have dedicated guides for the most popular ones:</p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <a href="/blog/learn-spanish-watching-netflix" className="no-underline bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] hover:border-[#C81FD4]/50 transition-colors">
+            <a href="/blog/learn-spanish-watching-tv" className="no-underline bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] hover:border-[#C81FD4]/50 transition-colors">
               <h3 className="text-lg font-bold text-[var(--text)] mb-2 mt-0">Spanish</h3>
-              <p className="text-[var(--text-dim)] text-sm mb-0">The deepest Netflix catalog. Extra en Espanol for beginners. Dreaming Spanish on YouTube. Read the full <span className="text-[#C81FD4]">Spanish Netflix guide</span>.</p>
+              <p className="text-[var(--text-dim)] text-sm mb-0">The deepest Netflix catalog. Extra en Espanol for beginners. Dreaming Spanish on YouTube. Read the full <span className="text-[#C81FD4]">Spanish TV guide</span>.</p>
             </a>
             <a href="/blog/learn-french-watching-netflix" className="no-underline bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] hover:border-[#C81FD4]/50 transition-colors">
               <h3 className="text-lg font-bold text-[var(--text)] mb-2 mt-0">French</h3>

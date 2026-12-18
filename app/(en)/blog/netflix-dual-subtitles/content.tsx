@@ -43,6 +43,12 @@ export default function NetflixDualSubtitlesContent() {
 
           <hr className="border-[var(--border)] my-12" />
 
+          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Does Netflix have dual subtitles?</h2>
+          <p className="text-[var(--text-dim)] mb-6">No. Netflix does not have a built-in dual subtitle feature. The Netflix player only lets you select one subtitle language at a time, so you can read the dialogue in your target language or in your own, but not both.</p>
+          <p className="text-[var(--text-dim)] mb-6">The free way to add a second language is a Chrome extension. Funlingo overlays a second subtitle track on top of the Netflix player, so your native language and your target language show together. It works on any Netflix title that offers subtitles in your two chosen languages, and setup takes about 30 seconds: install Funlingo, open Netflix in Chrome, and toggle on your two languages. The <a href="#setup" className="text-[#C81FD4] hover:underline">step-by-step setup</a> below walks through each click.</p>
+
+          <hr className="border-[var(--border)] my-12" />
+
           <img
             src="/blog-images/netflix-dual-subtitles-inline.jpg"
             alt="Installing a Chrome browser extension to enable dual subtitles on a streaming video"
@@ -71,7 +77,7 @@ export default function NetflixDualSubtitlesContent() {
 
           <hr className="border-[var(--border)] my-12" />
 
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Step-by-Step: Set Up Netflix Dual Subtitles with Funlingo</h2>
+          <h2 id="setup" className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Step-by-Step: Set Up Netflix Dual Subtitles with Funlingo</h2>
           <p className="text-[var(--text-dim)] mb-8">Follow these five steps to start watching Netflix with dual subtitles today. The entire process takes about 90 seconds.</p>
 
           <StepFlow steps={[{title:"Install Funlingo", desc:"Add the free extension from the Chrome Web Store. The icon appears in your toolbar."}, {title:"Open Netflix in Chrome", desc:"Sign in at netflix.com in the Chrome desktop browser, not the app."}, {title:"Pick a show and play", desc:"Choose a title with subtitles in your target language and start playing."}, {title:"Enable and configure", desc:"Click the Funlingo icon, toggle dual subtitles on, and set your target and native languages."}]} />
@@ -181,9 +187,6 @@ export default function NetflixDualSubtitlesContent() {
 
           <hr className="border-[var(--border)] my-12" />
 
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Does Netflix Have Dual Subtitles?</h2>
-          <p className="text-[var(--text-dim)] mb-6">Netflix does not have a built-in dual subtitle feature. The Netflix player only allows one subtitle language at a time. To display two subtitle languages simultaneously, you need a free Chrome extension like Funlingo that overlays a second subtitle track on top of the Netflix player. This works on any Netflix title that offers subtitles in your chosen languages.</p>
-
           <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Netflix Dual Subtitles on Chrome — Why Chrome Is Required</h2>
           <p className="text-[var(--text-dim)] mb-6">Dual subtitle extensions work exclusively in the Chrome desktop browser. This is because Chrome extensions can inject an overlay into the Netflix video player — something that isn&apos;t possible on the Netflix mobile app, smart TV apps, or other browsers like Safari or Firefox. If you primarily watch on a TV, you can cast from your Chrome browser using a Chromecast or HDMI cable to get dual subtitles on a bigger screen.</p>
 
@@ -215,7 +218,7 @@ export default function NetflixDualSubtitlesContent() {
             </div>
             <div className="flex items-start gap-3">
               <Check className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
-              <p className="text-[var(--text-dim)]"><strong className="text-[var(--text)]">Try learning Spanish on Netflix.</strong> Spanish content is one of the most popular choices for dual subtitle learning. See our guide on <a href="/blog/learn-spanish-watching-netflix" className="text-[#C81FD4] hover:underline">how to learn Spanish on Netflix</a> for show recommendations by level.</p>
+              <p className="text-[var(--text-dim)]"><strong className="text-[var(--text)]">Try learning Spanish on Netflix.</strong> Spanish content is one of the most popular choices for dual subtitle learning. See our guide on <a href="/blog/learn-spanish-watching-tv" className="text-[#C81FD4] hover:underline">how to learn Spanish on Netflix</a> for show recommendations by level.</p>
             </div>
           </div>
 

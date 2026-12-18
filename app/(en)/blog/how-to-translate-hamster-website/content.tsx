@@ -23,7 +23,7 @@ export default function HamsterWebsiteTranslationContent() {
                     </Badge>
 
                     <h1 className="font-heading-h1 text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text)] leading-tight">
-                        How to Translate Hamster Website
+                        How to Translate the Hamster Website Into Any Language
                     </h1>
 
                     <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-sm text-[var(--text-dim)] font-medium">
