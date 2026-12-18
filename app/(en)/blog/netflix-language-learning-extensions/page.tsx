@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Netflix Language Learning Extensions (2026): 5 Tools Tested & Compared",
+  "headline": "Best Netflix Language Learning Extensions (2027): 5 Tools Tested & Compared",
   "description": "Which Netflix language learning extension is actually worth it? We tested all 5 — Funlingo (free), Language Reactor ($7.99/mo), Trancy ($9.90/mo), Immersive Translate, and eJOY. Full comparison with features, pricing, and verdict.",
   "author": { "@type": "Organization", "name": "Funlingo Team" },
   "datePublished": "2026-03-19",
@@ -43,7 +43,7 @@ const faqSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/netflix-language-learning-extensions" title={"Netflix Language Learning Extensions: Top 5 for 2026"} />
+      <BreadcrumbSchema slug="/blog/netflix-language-learning-extensions" title={"Best Netflix Language Learning Extensions (2027): 5 Tools Tested & Compared"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <NetflixLanguageLearningExtensionsContent />
