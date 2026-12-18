@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-image.jpg"], title: "AiTalk Review (2027): Is It Worth $11.99 a Month?", description: "We tested AiTalk across several languages: grammar corrections work well, tonal pronunciation scoring doesn't. Price, pros, cons and who it's for.", type: "article", url: "/blog/aitalk-review" },
 };
 
-const articleSchema = { "@context": "https://schema.org", "@type": "Article", "headline": "AiTalk Review (2026): Is It Worth $11.99/Month? Honest Test Results", "description": "We tested AiTalk for several weeks across multiple languages. Here's our honest review: what works, what doesn't, and whether it's worth the $11.99/mo Trancy Pro price tag.", "author": { "@type": "Organization", "name": "Funlingo Team" }, "datePublished": "2026-03-21", "dateModified": "2026-03-21", "image": "https://getfunlingo.com/og-image.jpg", "publisher": { "@type": "Organization", "name": "Funlingo", "logo": { "@type": "ImageObject", "url": "https://getfunlingo.com/logo.png" } } };
+const articleSchema = { "@context": "https://schema.org", "@type": "Article", "headline": "AiTalk Review — AI Language Practice Tool (2027)", "description": "We tested AiTalk for several weeks across multiple languages. Here's our honest review: what works, what doesn't, and whether it's worth the $11.99/mo Trancy Pro price tag.", "author": { "@type": "Organization", "name": "Funlingo Team" }, "datePublished": "2026-03-21", "dateModified": "2026-03-21", "image": "https://getfunlingo.com/og-image.jpg", "publisher": { "@type": "Organization", "name": "Funlingo", "logo": { "@type": "ImageObject", "url": "https://getfunlingo.com/logo.png" } } };
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{ "@type": "Question", "name": "What is AiTalk?", "acceptedAnswer": { "@type": "Answer", "text": "AiTalk is an AI-powered language practice feature within Trancy that allows users to have spoken conversations with an AI tutor. It provides real-time feedback on pronunciation and grammar while simulating real-world conversation scenarios." } }, { "@type": "Question", "name": "Is AiTalk free?", "acceptedAnswer": { "@type": "Answer", "text": "AiTalk offers limited free conversations, but full access requires a Trancy Pro subscription starting at $11.99/month. For free language learning through real content, Funlingo offers unlimited dual subtitles on Netflix, YouTube, and Prime Video at no cost." } }] };
 
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/aitalk-review" title={"AiTalk Review — AI Language Practice Tool (2026)"} />
+      <BreadcrumbSchema slug="/blog/aitalk-review" title={"AiTalk Review — AI Language Practice Tool (2027)"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <AitalkReviewContent />
