@@ -3,16 +3,16 @@ import NetflixLanguageLearningExtensionsContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "5 Best Netflix Language Learning Extensions (2026) — Free & Paid Compared",
-  description: "Which Netflix language learning extension is actually worth it? We tested all 5 — Funlingo (free), Language Reactor ($7.99/mo), Trancy ($9.90/mo), Immersive Translate, and eJOY. Full comparison with features, pricing, and verdict.",
+  title: { absolute: "5 Best Netflix Language Learning Extensions (2026)" },
+  description: "Language Reactor, Trancy, Funlingo, Immersive Translate and eJOY tested on Netflix: dual subtitles, word lookup, price and the best free pick.",
   keywords: "netflix language learning extension, netflix dual subtitles extension, learn language netflix chrome, language reactor alternative, best netflix language tool 2026",
   alternates: {
     canonical: "/blog/netflix-language-learning-extensions",
   },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "5 Best Netflix Language Learning Extensions (2026) — Free & Paid Compared",
-    description: "Which Netflix language learning extension is actually worth it? We tested all 5 — Funlingo (free), Language Reactor ($7.99/mo), Trancy ($9.90/mo), Immersive Translate, and eJOY. Full comparison with features, pricing, and verdict.",
+    title: "5 Best Netflix Language Learning Extensions (2026)",
+    description: "Language Reactor, Trancy, Funlingo, Immersive Translate and eJOY tested on Netflix: dual subtitles, word lookup, price and the best free pick.",
     type: "article",
     url: "/blog/netflix-language-learning-extensions",
   },
