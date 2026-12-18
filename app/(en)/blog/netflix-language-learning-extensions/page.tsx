@@ -3,7 +3,7 @@ import NetflixLanguageLearningExtensionsContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: { absolute: "5 Best Netflix Language Learning Extensions (2026)" },
+  title: { absolute: "5 Best Netflix Language Learning Extensions (2027)" },
   description: "Language Reactor, Trancy, Funlingo, Immersive Translate and eJOY tested on Netflix: dual subtitles, word lookup, price and the best free pick.",
   keywords: "netflix language learning extension, netflix dual subtitles extension, learn language netflix chrome, language reactor alternative, best netflix language tool 2026",
   alternates: {
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "5 Best Netflix Language Learning Extensions (2026)",
+    title: "5 Best Netflix Language Learning Extensions (2027)",
     description: "Language Reactor, Trancy, Funlingo, Immersive Translate and eJOY tested on Netflix: dual subtitles, word lookup, price and the best free pick.",
     type: "article",
     url: "/blog/netflix-language-learning-extensions",
