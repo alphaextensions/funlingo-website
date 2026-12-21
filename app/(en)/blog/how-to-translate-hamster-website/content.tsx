@@ -53,7 +53,7 @@ export default function HamsterWebsiteTranslationContent() {
                             Translate any Hamster website in seconds — free.
                         </p>
                         <a
-                            href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+                            href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="no-underline"
@@ -240,7 +240,7 @@ export default function HamsterWebsiteTranslationContent() {
                             Bilingual display. Word-level lookups. Pronunciation audio. Vocabulary saving. Everything you need to translate and learn — in one extension.
                         </p>
                         <a
-                            href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+                            href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="no-underline"

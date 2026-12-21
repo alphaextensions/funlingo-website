@@ -383,7 +383,7 @@ export default function WordsWithAIContent() {
               Netflix, YouTube, and more — completely free.
             </p>
             <a
-              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
               target="_blank"
               rel="noopener noreferrer"
             >
