@@ -38,7 +38,7 @@
     },
     "switched": {
       "label": "Знайшовся інший інструмент",
-      "prompt": "На який?",
+      "prompt": "Який саме?",
       "placeholder": "напр. Language Reactor, Trancy…"
     },
     "trying": {
