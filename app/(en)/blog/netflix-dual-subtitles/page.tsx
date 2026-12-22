@@ -3,11 +3,11 @@ import NetflixDualSubtitlesContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "How to Get Dual Subtitles on Netflix — Free Setup in 30 Seconds (2026)",
-  description: "Netflix doesn't support dual subtitles natively — but you can add them for free in 30 seconds with a Chrome extension. Step-by-step guide with troubleshooting tips and the best extensions compared.",
+  title: { absolute: "Netflix Dual Subtitles: How to Show 2 Languages (Free)" },
+  description: "Netflix can't show two subtitles at once on its own. Here's the free 30-second way to add a second language in Chrome, step by step.",
   keywords: "netflix dual subtitles, dual subtitles netflix, netflix two subtitles, netflix language learning subtitles, watch netflix two languages, netflix subtitle extension, does netflix have dual subtitles, netflix dual subtitles chrome extension",
   alternates: { canonical: "/blog/netflix-dual-subtitles" },
-  openGraph: { images: ["/og-image.jpg"], title: "How to Get Dual Subtitles on Netflix — Free Setup in 30 Seconds (2026)", description: "Netflix doesn't support dual subtitles natively — but you can add them for free in 30 seconds with a Chrome extension. Step-by-step guide with troubleshooting tips and the best extensions compared.", type: "article", url: "/blog/netflix-dual-subtitles" },
+  openGraph: { images: ["/og-image.jpg"], title: "Netflix Dual Subtitles: How to Show 2 Languages (Free)", description: "Netflix can't show two subtitles at once on its own. Here's the free 30-second way to add a second language in Chrome, step by step.", type: "article", url: "/blog/netflix-dual-subtitles" },
 };
 
 const articleSchema = { "@context": "https://schema.org", "@type": "Article", "headline": "How to Get Dual Subtitles on Netflix (Free, 30-Second Setup)", "description": "Netflix doesn't support dual subtitles natively — but you can add them for free in 30 seconds with a Chrome extension. Step-by-step guide with troubleshooting tips and the best extensions compared.", "author": { "@type": "Organization", "name": "Funlingo Team" }, "datePublished": "2026-03-19", "dateModified": "2026-03-19", "image": "https://getfunlingo.com/og-image.jpg", "publisher": { "@type": "Organization", "name": "Funlingo", "logo": { "@type": "ImageObject", "url": "https://getfunlingo.com/logo.png" } } };

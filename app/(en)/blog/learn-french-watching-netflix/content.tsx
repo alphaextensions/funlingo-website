@@ -72,7 +72,7 @@ export default function LearnFrenchNetflixContent() {
           </div>
 
           <p className="text-[var(--text-dim)] mb-6">Dual subtitles address every single one of these challenges. When you hear &quot;lay-zah-mee&quot; and simultaneously see &quot;les amis&quot; written on screen with the English &quot;the friends&quot; below it, your brain makes three connections at once: the sound, the spelling, and the meaning. Over hundreds of hours, these connections become automatic. You stop hearing a blur and start hearing words.</p>
-          <p className="text-[var(--text-dim)] mb-6">Learn how to set up dual subtitles in our step-by-step guide: <a href="/blog/how-to-get-dual-subtitles-on-netflix" className="text-[#C81FD4] hover:underline">How to Get Dual Subtitles on Netflix</a>.</p>
+          <p className="text-[var(--text-dim)] mb-6">Learn how to set up dual subtitles in our step-by-step guide: <a href="/blog/netflix-dual-subtitles" className="text-[#C81FD4] hover:underline">How to Get Dual Subtitles on Netflix</a>.</p>
 
           <hr className="border-[var(--border)] my-12" />
 

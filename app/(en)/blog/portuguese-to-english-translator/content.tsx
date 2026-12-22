@@ -466,7 +466,7 @@ export default function PortugueseToEnglishTranslatorContent() {
             </ul>
           </div>
 
-          <p className="text-[var(--text-dim)] mb-6">For more recommendations on language learning through streaming, check out our guide on <a href="/blog/learn-spanish-watching-netflix" className="text-[#C81FD4] hover:underline">learning languages by watching Netflix</a>.</p>
+          <p className="text-[var(--text-dim)] mb-6">For more recommendations on language learning through streaming, check out our guide on <a href="/blog/learn-spanish-watching-tv" className="text-[#C81FD4] hover:underline">learning languages by watching Netflix</a>.</p>
 
           <hr className="border-[var(--border)] my-12" />
 

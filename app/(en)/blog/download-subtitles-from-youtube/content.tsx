@@ -34,7 +34,7 @@ export default function DownloadSubtitlesFromYoutubeContent() {
             Guide
           </Badge>
           <h1 className="font-heading-h1 text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text)] leading-tight">
-            How to Download Subtitles from YouTube (3 Free Methods)
+            Download YouTube Subtitles (SRT, TXT): 3 Free Ways
           </h1>
           <p className="text-lg text-[var(--text-dim)] max-w-2xl mx-auto lg:mx-0">
             A complete step-by-step guide to downloading YouTube subtitles in

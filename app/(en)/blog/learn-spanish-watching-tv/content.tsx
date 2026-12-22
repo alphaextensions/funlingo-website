@@ -16,7 +16,7 @@ export default function LearnSpanishWatchingTvContent() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/40 via-[var(--bg)] to-[var(--bg)] z-0 pointer-events-none" />
         <div className="relative z-10 max-w-4xl mx-auto flex flex-col gap-6 text-center lg:text-left">
           <Badge className="w-fit mx-auto lg:mx-0 bg-[rgba(200,31,212,0.1)] text-[#C81FD4] border-[#C81FD4]/20 px-3 py-1">Guide</Badge>
-          <h1 className="font-heading-h1 text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text)] leading-tight">Learn Spanish Watching TV: Your Complete 2026 Guide</h1>
+          <h1 className="font-heading-h1 text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text)] leading-tight">Learn Spanish Watching TV: Your Complete 2027 Guide</h1>
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-sm text-[var(--text-dim)] font-medium">
             <div className="flex items-center gap-1"><Calendar className="w-4 h-4" /> April 18, 2026</div>
             <div className="flex items-center gap-1"><User className="w-4 h-4" /> Funlingo Team</div>
@@ -73,7 +73,7 @@ export default function LearnSpanishWatchingTvContent() {
               <li><strong className="text-[var(--text)]">Club de Cuervos</strong> — A Mexican comedy about a wealthy family fighting over a soccer team. Rich in Mexican Spanish idioms, humor, and cultural references.</li>
               <li><strong className="text-[var(--text)]">Narcos</strong> — A Netflix original that mixes English and Colombian Spanish. Useful for training your ear to switch between languages and understanding Latin American accents.</li>
             </ul>
-            <p className="text-[var(--text-dim)] mt-4 mb-0">For a full Netflix-specific breakdown, read our guide on <a href="/blog/learn-spanish-watching-netflix" className="text-[#C81FD4] hover:underline">how to learn Spanish watching Netflix</a>.</p>
+            <p className="text-[var(--text-dim)] mt-4 mb-0">For more Netflix picks and how to set Netflix up for Spanish, see <a href="#netflix" className="text-[#C81FD4] hover:underline">Best Spanish Shows on Netflix</a> below.</p>
           </div>
 
           <h3 className="text-xl font-bold text-[var(--text)] mb-4 flex items-center gap-2"><Sparkles className="w-5 h-5 text-[#C81FD4]" /> Advanced (C1-C2)</h3>
@@ -94,6 +94,27 @@ export default function LearnSpanishWatchingTvContent() {
               <li><strong className="text-[var(--text)]">Dreaming Spanish</strong> — Built around the comprehensible input method. Videos are categorized by level so you always watch content matched to your ability.</li>
             </ul>
           </div>
+
+          <hr className="border-[var(--border)] my-12" />
+
+          {/* ── Best Spanish Shows on Netflix (merged from /blog/learn-spanish-watching-netflix, now a 301 here) ── */}
+          <img
+            src="/blog-images/learn-spanish-watching-netflix-inline.jpg"
+            alt="Watching a Spanish TV drama at night with dual Spanish and English subtitles"
+            width={1600}
+            height={893}
+            loading="lazy"
+          />
+          <h2 id="netflix" className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Best Spanish Shows on Netflix</h2>
+          <p className="text-[var(--text-dim)] mb-6">Netflix has the largest library of Spanish-language content of any streaming platform. From gritty crime dramas set in Colombia to lighthearted comedies from Spain, there are hundreds of titles that can double as language lessons. Most of the picks above are on Netflix, including Extra en Espanol, Destinos, Pocoyo, La Casa de Papel, Elite, Club de Cuervos, Narcos, Vis a Vis and El Marginal. Two more Netflix picks are worth adding to your list:</p>
+          <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] mb-6">
+            <ul className="list-none space-y-2 text-[var(--text-dim)] mb-0">
+              <li><strong className="text-[var(--text)]">Peppa Pig (Spanish dub)</strong> — Beginner. Short episodes with basic vocabulary and repetitive sentence structures.</li>
+              <li><strong className="text-[var(--text)]">Paquita Salas</strong> — Advanced. A Spanish comedy with fast, natural dialogue full of pop culture references and industry jargon.</li>
+            </ul>
+          </div>
+          <p className="text-[var(--text-dim)] mb-6"><strong className="text-[var(--text)]">Spain Spanish or Latin American Spanish?</strong> They differ in pronunciation, vocabulary and some grammar, and Netflix labels them separately. Choose based on your goals; both are mutually intelligible.</p>
+          <p className="text-[var(--text-dim)] mb-6">Netflix only shows one subtitle language at a time, so to see Spanish and English together you need a free extension. Follow our <a href="/blog/netflix-dual-subtitles" className="text-[#C81FD4] hover:underline">Netflix dual subtitles setup guide</a>; it takes about 30 seconds.</p>
 
           <hr className="border-[var(--border)] my-12" />
 

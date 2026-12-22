@@ -163,7 +163,7 @@ export default function BestDualSubtitleExtensionContent() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-6">Getting Started with Dual Subtitles</h2>
-          <p className="text-[var(--text-dim)] mb-6">Once you choose your extension, getting started takes less than a minute. For a step-by-step walkthrough, check out our guide on <a href="/blog/how-to-get-dual-subtitles-on-netflix" className="text-[#C81FD4] hover:underline">how to get dual subtitles on Netflix</a>.</p>
+          <p className="text-[var(--text-dim)] mb-6">Once you choose your extension, getting started takes less than a minute. For a step-by-step walkthrough, check out our guide on <a href="/blog/netflix-dual-subtitles" className="text-[#C81FD4] hover:underline">how to get dual subtitles on Netflix</a>.</p>
           <p className="text-[var(--text-dim)] mb-6">After you are set up, you can start <a href="/blog/vocabulary-building-watching-shows" className="text-[#C81FD4] hover:underline">building vocabulary while watching shows</a> using proven strategies that turn passive viewing into active learning.</p>
 
           <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] mb-12">
