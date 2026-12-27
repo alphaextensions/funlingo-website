@@ -1292,6 +1292,16 @@ html {
   transition: filter .15s ease;
 }
 .fnl-installcard-btn:hover { filter: brightness(1.08); color: #fff; }
+/* Wider screens (≥1440px): the gutter is ~320px, so the card grows to 256px
+   and its text steps up for at-a-glance reading. */
+@media (min-width: 1440px) {
+  .fnl-installcard { width: 256px; padding: 16px; }
+  .fnl-installcard-kicker { font-size: 12px; }
+  .fnl-installcard-demo { height: 88px; }
+  .fnl-installcard-sub { font-size: 14px; padding: 2px 8px; }
+  .fnl-installcard-line { font-size: 16px; }
+  .fnl-installcard-btn { font-size: 14.5px; padding: 11px 8px; }
+}
 .fnl-installcard-btn:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   .fnl-installcard, .fnl-installcard[data-show] { transition: none; }
