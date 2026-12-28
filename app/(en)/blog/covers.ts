@@ -14,7 +14,6 @@ export type Cover = {
 };
 
 const COVERS: Record<string, [string, string, string, string, string, string]> = {
-  "does-netflix-have-dual-subtitles": ["NETFLIX", "ES · EN", "¿Dónde están los ", "subtítulos", "?", "Where are the subtitles?"],
   "immersive-translate-free": ["ANY SITE", "FR · EN", "C'est ", "gratuit", " ?", "Is it free?"],
   "learn-spanish-watching-tv": ["NETFLIX", "ES · EN", "Vamos a ", "aprender", " juntos.", "We're going to learn together."],
   "language-reactor-alternatives": ["YOUTUBE", "DE · EN", "Es gibt eine ", "Alternative", ".", "There is an alternative."],

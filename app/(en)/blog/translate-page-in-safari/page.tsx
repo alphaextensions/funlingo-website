@@ -3,16 +3,16 @@ import TranslatePageInSafariContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "How to Translate a Web Page in Safari (Mac, iPhone, iPad) | Funlingo",
-  description: "Step-by-step guide to translating web pages in Safari on Mac, iPhone, and iPad. Learn about Safari's built-in translation, supported languages, limitations, and the best third-party alternatives for 2026.",
+  title: { absolute: "How to Translate a Web Page in Safari (Mac & iPhone)" },
+  description: "Translate any page in Safari on Mac, iPhone and iPad, which languages work, and what to do when translation doesn't show up.",
   keywords: "how to translate a page in safari, safari translate web page, translate website safari mac, safari translation iphone, safari translate not showing, translate page safari ipad",
   alternates: {
     canonical: "/blog/translate-page-in-safari",
   },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "How to Translate a Web Page in Safari (Mac, iPhone, iPad)",
-    description: "Step-by-step guide to translating web pages in Safari on Mac, iPhone, and iPad. Learn about Safari's built-in translation, supported languages, limitations, and the best third-party alternatives for 2026.",
+    title: "How to Translate a Web Page in Safari (Mac & iPhone)",
+    description: "Translate any page in Safari on Mac, iPhone and iPad, which languages work, and what to do when translation doesn't show up.",
     type: "article",
     url: "/blog/translate-page-in-safari",
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How to Translate a Web Page in Safari (Mac, iPhone, iPad)",
+  "headline": "How to Translate a Web Page in Safari (Mac & iPhone)",
   "description": "Step-by-step guide to translating web pages in Safari on Mac, iPhone, and iPad. Learn about Safari's built-in translation, supported languages, limitations, and the best third-party alternatives for 2026.",
   "author": { "@type": "Organization", "name": "Funlingo Team" },
   "datePublished": "2026-03-20",
@@ -58,7 +58,7 @@ const howToSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/translate-page-in-safari" title={"How to Translate a Web Page in Safari (Mac, iPhone, iPad)"} />
+      <BreadcrumbSchema slug="/blog/translate-page-in-safari" title={"How to Translate a Web Page in Safari (Mac & iPhone)"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />

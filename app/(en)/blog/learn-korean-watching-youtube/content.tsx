@@ -111,7 +111,7 @@ export default function LearnKoreanYouTubeContent() {
             <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)]"><Headphones className="w-8 h-8 text-[#C81FD4] mb-4" /><h3 className="text-xl font-bold text-[var(--text)] mb-2">Shadow the Speakers</h3><p className="text-sm text-[var(--text-dim)]">Try repeating what the speakers say immediately after hearing it. This shadowing technique improves pronunciation and intonation.</p></div>
           </div>
 
-          <p className="text-[var(--text-dim)] mb-6">Once you are comfortable with YouTube, expand to Netflix for longer-form Korean content. Read our guide on <a href="/blog/learn-spanish-watching-netflix" className="text-[#C81FD4] hover:underline">learning languages with Netflix</a> for strategies that apply to Korean dramas as well. You can also learn how to <a href="/blog/vocabulary-building-watching-shows" className="text-[#C81FD4] hover:underline">build vocabulary while watching shows</a> for more advanced techniques.</p>
+          <p className="text-[var(--text-dim)] mb-6">Once you are comfortable with YouTube, expand to Netflix for longer-form Korean content. Read our guide on <a href="/blog/learn-spanish-watching-tv" className="text-[#C81FD4] hover:underline">learning languages with Netflix</a> for strategies that apply to Korean dramas as well. You can also learn how to <a href="/blog/vocabulary-building-watching-shows" className="text-[#C81FD4] hover:underline">build vocabulary while watching shows</a> for more advanced techniques.</p>
 
           <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)] mb-12">
             <h3 className="text-xl font-bold text-[var(--text)] mb-4">Frequently Asked Questions</h3>

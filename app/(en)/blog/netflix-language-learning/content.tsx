@@ -79,7 +79,7 @@ export default function NetflixLanguageLearningContent() {
             </div>
             <div className="bg-[var(--surface)] p-5 rounded-xl border border-[var(--border)]">
               <h3 className="text-lg font-bold text-[var(--text)] mb-2">Step 3: Configure Subtitles</h3>
-              <p className="text-sm text-[var(--text-dim)]">For beginners, use subtitles in your native language. For intermediate learners, switch to target language subtitles. For the best results at any level, use dual subtitles with a tool like <a href="/blog/how-to-get-dual-subtitles-on-netflix" className="text-[#C81FD4] hover:underline">Funlingo</a>.</p>
+              <p className="text-sm text-[var(--text-dim)]">For beginners, use subtitles in your native language. For intermediate learners, switch to target language subtitles. For the best results at any level, use dual subtitles with a tool like <a href="/blog/netflix-dual-subtitles" className="text-[#C81FD4] hover:underline">Funlingo</a>.</p>
             </div>
             <div className="bg-[var(--surface)] p-5 rounded-xl border border-[var(--border)]">
               <h3 className="text-lg font-bold text-[var(--text)] mb-2">Step 4: Install a Dual Subtitle Extension</h3>
@@ -99,7 +99,7 @@ export default function NetflixLanguageLearningContent() {
           <p className="text-[var(--text-dim)] mb-6">Here is how it works: your target language appears as the primary subtitle, and your native language appears below it. You read the target language first, and glance at the translation only when needed. Over time, you glance down less and less as your comprehension improves.</p>
 
           <DualSubtitleDemo targetLang="Spanish" target="No me lo puedo creer" highlight="creer" native="I can't believe it" />
-          <p className="text-[var(--text-dim)] mb-6">Funlingo makes this effortless. After installing the free Chrome extension, dual subtitles appear automatically on Netflix. You can also click any word to see its translation, save vocabulary, and review it later. Learn more in our <a href="/blog/how-to-get-dual-subtitles-on-netflix" className="text-[#C81FD4] hover:underline">step-by-step setup guide</a>.</p>
+          <p className="text-[var(--text-dim)] mb-6">Funlingo makes this effortless. After installing the free Chrome extension, dual subtitles appear automatically on Netflix. You can also click any word to see its translation, save vocabulary, and review it later. Learn more in our <a href="/blog/netflix-dual-subtitles" className="text-[#C81FD4] hover:underline">step-by-step setup guide</a>.</p>
 
           <div className="text-center py-8 px-6 rounded-2xl bg-[rgba(200,31,212,0.05)] border border-[#C81FD4]/20 mb-12">
             <p className="text-lg text-[var(--text)] mb-6">Get dual subtitles on Netflix in under 30 seconds. Completely free.</p>
@@ -125,7 +125,7 @@ export default function NetflixLanguageLearningContent() {
             </div>
             <div className="bg-[var(--surface)] p-4 rounded-xl border border-[var(--border)]">
               <div className="flex items-center justify-between mb-2"><strong className="text-[var(--text)]">Extra (in Spanish)</strong><Badge className="bg-green-500/10 text-green-400 border-green-500/20">Beginner</Badge></div>
-              <p className="text-sm text-[var(--text-dim)]">A sitcom specifically designed for language learners. Slow, clear dialogue with simple vocabulary. Perfect starting point for beginners. For a deeper dive, see our <a href="/blog/learn-spanish-watching-netflix" className="text-[#C81FD4] hover:underline">complete guide to learning Spanish on Netflix</a>.</p>
+              <p className="text-sm text-[var(--text-dim)]">A sitcom specifically designed for language learners. Slow, clear dialogue with simple vocabulary. Perfect starting point for beginners. For a deeper dive, see our <a href="/blog/learn-spanish-watching-tv" className="text-[#C81FD4] hover:underline">complete guide to learning Spanish on Netflix</a>.</p>
             </div>
           </div>
 

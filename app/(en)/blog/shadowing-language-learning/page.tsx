@@ -3,16 +3,16 @@ import ShadowingLanguageLearningContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "What Is Shadowing in Language Learning? (+ AI Tools) | Funlingo",
-  description: "Learn the shadowing technique for language learning: the science behind it, step-by-step guide, best content sources, and how AI tools like Funlingo supercharge your practice.",
+  title: { absolute: "Shadowing in Language Learning: How to Do It, Step by Step" },
+  description: "Learn the shadowing technique for language learning: the science behind it, a step-by-step guide, the best content sources and AI tools that help.",
   keywords: "shadowing ai, shadowing language learning, language shadowing technique, shadowing method, learn language by repeating, shadowing practice",
   alternates: {
     canonical: "/blog/shadowing-language-learning",
   },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "What Is Shadowing in Language Learning? (+ AI Tools)",
-    description: "Learn the shadowing technique for language learning: the science behind it, step-by-step guide, best content sources, and how AI tools like Funlingo supercharge your practice.",
+    title: "Shadowing in Language Learning: How to Do It, Step by Step",
+    description: "Learn the shadowing technique for language learning: the science behind it, a step-by-step guide, the best content sources and AI tools that help.",
     type: "article",
     url: "/blog/shadowing-language-learning",
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "What Is Shadowing in Language Learning? (+ AI Tools)",
+  "headline": "Shadowing in Language Learning: How to Do It, Step by Step",
   "description": "Learn the shadowing technique for language learning: the science behind it, step-by-step guide, best content sources, and how AI tools like Funlingo supercharge your practice.",
   "author": { "@type": "Organization", "name": "Funlingo Team" },
   "datePublished": "2026-03-19",
@@ -43,7 +43,7 @@ const faqSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/shadowing-language-learning" title={"What Is Shadowing in Language Learning? (+ AI Tools)"} />
+      <BreadcrumbSchema slug="/blog/shadowing-language-learning" title={"Shadowing in Language Learning: How to Do It, Step by Step"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <ShadowingLanguageLearningContent />

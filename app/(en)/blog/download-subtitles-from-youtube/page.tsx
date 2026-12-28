@@ -3,17 +3,15 @@ import DownloadSubtitlesFromYoutubeContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "How to Download Subtitles from YouTube (3 Free Methods) | Funlingo",
-  description:
-    "Learn how to download subtitles from YouTube for free using 3 easy methods: YouTube's built-in transcript, online tools like DownSub, and browser extensions. SRT, TXT & more formats.",
+  title: { absolute: "Download YouTube Subtitles (SRT, TXT): 3 Free Ways" },
+  description: "Get any YouTube video's subtitles as SRT or TXT: YouTube's transcript, DownSub, or an extension. Or skip the download and watch with two subtitles.",
   keywords:
     "download subtitles from youtube, youtube subtitle download, download youtube captions, youtube srt download, save youtube subtitles, extract youtube subtitles, youtube transcript download",
   alternates: { canonical: "/blog/download-subtitles-from-youtube" },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "How to Download Subtitles from YouTube (3 Free Methods)",
-    description:
-      "Step-by-step guide to downloading YouTube subtitles for free. Covers YouTube transcript, online tools, and browser extensions for SRT & TXT formats.",
+    title: "Download YouTube Subtitles (SRT, TXT): 3 Free Ways",
+    description: "Get any YouTube video's subtitles as SRT or TXT: YouTube's transcript, DownSub, or an extension. Or skip the download and watch with two subtitles.",
     type: "article",
     url: "/blog/download-subtitles-from-youtube",
   },
@@ -22,7 +20,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "How to Download Subtitles from YouTube (3 Free Methods)",
+  headline: "Download YouTube Subtitles (SRT, TXT): 3 Free Ways",
   description:
     "Learn how to download subtitles from YouTube for free using 3 easy methods: YouTube's built-in transcript, online tools like DownSub, and browser extensions.",
   author: { "@type": "Organization", name: "Funlingo Team" },
@@ -118,7 +116,7 @@ const howToSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/download-subtitles-from-youtube" title={"How to Download Subtitles from YouTube (3 Free Methods)"} />
+      <BreadcrumbSchema slug="/blog/download-subtitles-from-youtube" title={"Download YouTube Subtitles (SRT, TXT): 3 Free Ways"} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}

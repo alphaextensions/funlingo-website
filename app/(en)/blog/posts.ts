@@ -81,15 +81,6 @@ export const posts: BlogPost[] = [
       slug: "/blog/learn-spanish-watching-tv"
     },
     {
-      id: -41,
-      title: "Does Netflix Have Dual Subtitles? (2026 Answer + Free Fix)",
-      excerpt: "Netflix doesn't support dual subtitles natively — but you can add them for free in 30 seconds with a Chrome extension. Here's how.",
-      date: "April 18, 2026",
-      author: "Funlingo Team",
-      category: "Guide",
-      slug: "/blog/does-netflix-have-dual-subtitles"
-    },
-    {
       id: -40,
       title: "7 Best Language Reactor Alternatives (2026) — Free & Paid Options",
       excerpt: "Language Reactor not meeting your needs? Compare 7 alternatives including Funlingo (free, supports Prime Video), Trancy, Immersive Translate, eJOY, and more.",
@@ -430,15 +421,6 @@ export const posts: BlogPost[] = [
       author: "Funlingo Team",
       category: "Guide",
       slug: "/blog/learn-korean-watching-youtube"
-    },
-    {
-      id: -3,
-      title: "How to Learn Spanish Watching Netflix (Your Complete 2026 Guide)",
-      excerpt: "Discover the best Netflix shows by level, a proven dual subtitle method, and a free 15-minute daily routine to learn Spanish. Start tonight.",
-      date: "March 14, 2026",
-      author: "Funlingo Team",
-      category: "Guide",
-      slug: "/blog/learn-spanish-watching-netflix"
     },
     {
       id: -2,

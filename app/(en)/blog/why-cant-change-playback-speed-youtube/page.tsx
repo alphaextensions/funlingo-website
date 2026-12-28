@@ -3,17 +3,15 @@ import PlaybackSpeedYoutubeContent from "./content";
 import BreadcrumbSchema from "../_components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Why Can't I Change Playback Speed on YouTube? (Fixed) | Funlingo",
-  description:
-    "Can't change playback speed on YouTube? Here are the most common causes and fixes — including browser issues, outdated apps, embedded videos, and restricted content.",
+  title: { absolute: "Can't Change Playback Speed on YouTube? How to Fix It" },
+  description: "Can't change playback speed on YouTube? The most common causes and fixes, from browser issues and old apps to embedded and restricted videos.",
   keywords:
     "why can't i change playback speed on youtube, youtube playback speed not working, youtube speed control greyed out, youtube playback speed missing, change youtube speed, youtube slow motion not working",
   alternates: { canonical: "/blog/why-cant-change-playback-speed-youtube" },
   openGraph: {
     images: ["/og-image.jpg"],
-    title: "Why Can't I Change Playback Speed on YouTube? (Fixed)",
-    description:
-      "Troubleshoot and fix YouTube playback speed issues. Covers browser problems, app bugs, embedded videos, and tips for language learners using speed controls.",
+    title: "Can't Change Playback Speed on YouTube? How to Fix It",
+    description: "Can't change playback speed on YouTube? The most common causes and fixes, from browser issues and old apps to embedded and restricted videos.",
     type: "article",
     url: "/blog/why-cant-change-playback-speed-youtube",
   },
@@ -22,7 +20,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Why Can't I Change Playback Speed on YouTube? (Fixed)",
+  headline: "Can't Change Playback Speed on YouTube? How to Fix It",
   description:
     "Can't change playback speed on YouTube? Here are the most common causes and fixes — including browser issues, outdated apps, embedded videos, and restricted content.",
   author: { "@type": "Organization", name: "Funlingo Team" },
@@ -86,7 +84,7 @@ const faqSchema = {
 export default function Page() {
   return (
     <>
-      <BreadcrumbSchema slug="/blog/why-cant-change-playback-speed-youtube" title={"Why Can't I Change Playback Speed on YouTube? (Fixed)"} />
+      <BreadcrumbSchema slug="/blog/why-cant-change-playback-speed-youtube" title={"Can't Change Playback Speed on YouTube? How to Fix It"} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}

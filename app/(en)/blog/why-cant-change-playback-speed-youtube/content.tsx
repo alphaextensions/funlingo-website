@@ -36,7 +36,7 @@ export default function PlaybackSpeedYoutubeContent() {
             Guide
           </Badge>
           <h1 className="font-heading-h1 text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text)] leading-tight">
-            Why Can&apos;t I Change Playback Speed on YouTube? (Fixed)
+            Can&apos;t Change Playback Speed on YouTube? How to Fix It
           </h1>
           <p className="text-lg text-[var(--text-dim)] max-w-2xl mx-auto lg:mx-0">
             Troubleshoot and fix the most common reasons why YouTube playback

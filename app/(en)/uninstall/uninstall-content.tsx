@@ -195,6 +195,8 @@ export default function UninstallContent({ s }: { s: Strings }) {
   const selected = REASONS.find((r) => r.key === reasonKey) || null;
 
   useEffect(() => {
+    // page.tsx is switching to the user's language: that page logs instead.
+    if ((window as { __funlingoUninstallRedirect?: boolean }).__funlingoUninstallRedirect) return;
     if (uninstallLogSentRef.current) return;
     uninstallLogSentRef.current = true;
     logUninstallRedirect();
