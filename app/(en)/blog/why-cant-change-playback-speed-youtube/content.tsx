@@ -200,7 +200,7 @@ export default function PlaybackSpeedYoutubeContent() {
           <p>
             Note that well-built extensions like{" "}
             <a
-              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#C81FD4] no-underline hover:underline"
@@ -553,7 +553,7 @@ export default function PlaybackSpeedYoutubeContent() {
           <p>
             For the best language learning experience on YouTube, consider using{" "}
             <a
-              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#C81FD4] no-underline hover:underline"
@@ -744,7 +744,7 @@ export default function PlaybackSpeedYoutubeContent() {
               Video — completely free.
             </p>
             <a
-              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+              href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
               target="_blank"
               rel="noopener noreferrer"
               className="no-underline"

@@ -3,9 +3,10 @@
 import * as React from "react";
 import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
-import { List, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
+import { blogLocale } from "./blogLocale";
 
-type Heading = { id: string; text: string; level: 2 | 3 };
+type Heading = { id: string; text: string };
 
 function slugify(text: string): string {
   return text
@@ -17,31 +18,46 @@ function slugify(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
+// Headings written only in non-Latin script (the zh posts) slugify to "".
+// Keep any letters/numbers in that case so they still get a readable id.
+function unicodeSlugify(text: string): string {
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/[^\p{L}\p{N}\s-]/gu, "")
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+const LABELS = {
+  en: { title: "In this article", count: (n: number) => `${n} sections` },
+  "zh-CN": { title: "本文目录", count: (n: number) => `${n} 个部分` },
+  "zh-TW": { title: "本文目錄", count: (n: number) => `${n} 個部分` },
+} as const;
+
 /**
- * Auto-generated table of contents for blog posts.
- *
- * Rendered once via app/blog/layout.tsx so it applies to every post without
- * touching the individual content files. It scans the rendered `.prose`
- * article for h2/h3 headings, injects stable ids, and renders:
- *   - a sticky "On this page" sidebar in the right gutter on xl+ screens
- *   - an inline collapsible card at the top of the article on smaller screens
- *     (portaled into the article so it never collides with the chat widget /
- *     back-to-top button in the bottom-right corner)
- * If no article or fewer than 2 headings are found, it renders nothing.
+ * Compact, collapsed-by-default table of contents at the top of every blog
+ * post ("In this article · N sections"). Rendered once from the blog layout
+ * and portaled to the top of the `.prose` article, so no post file needs
+ * editing. It injects stable ids on every h2/h3 (so existing #anchor links
+ * keep working) but lists only the h2s, so long posts stay short.
+ * Renders nothing on the /blog index or on posts with fewer than 2 sections.
  */
 export default function TableOfContents() {
   const [headings, setHeadings] = React.useState<Heading[]>([]);
-  const [activeId, setActiveId] = React.useState<string>("");
   const [mount, setMount] = React.useState<HTMLElement | null>(null);
-  const [open, setOpen] = React.useState(true);
+  const [open, setOpen] = React.useState(false);
+  const [lang, setLang] = React.useState<keyof typeof LABELS>("en");
   const pathname = usePathname();
 
   React.useEffect(() => {
-    // Reset for the new route — these run inside app/blog/layout.tsx, which
-    // persists across client-side navigation between posts.
+    // Reset for the new route: the blog layout persists across client-side
+    // navigation between posts.
     setHeadings([]);
-    setActiveId("");
     setMount(null);
+    setOpen(false);
+    setLang(blogLocale());
     const article = document.querySelector<HTMLElement>(".prose");
     if (!article) return;
 
@@ -51,125 +67,105 @@ export default function TableOfContents() {
     const used = new Set<string>();
     const collected: Heading[] = [];
 
-    for (const node of nodes) {
+    nodes.forEach((node, i) => {
       const text = (node.textContent || "").trim();
-      if (!text) continue;
-      const base = node.id || slugify(text);
-      if (!base) continue;
+      if (!text) return;
+      const base =
+        node.id || slugify(text) || unicodeSlugify(text) || `section-${i + 1}`;
       let unique = base;
       let n = 2;
       while (used.has(unique)) unique = `${base}-${n++}`;
       used.add(unique);
       node.id = unique;
+      // Land below the sticky navbar.
       node.style.scrollMarginTop = "88px";
-      collected.push({
-        id: unique,
-        text,
-        level: node.tagName === "H3" ? 3 : 2,
-      });
-    }
+      if (node.tagName === "H2") collected.push({ id: unique, text });
+    });
 
-    if (collected.length < 2) return;
+    // Ids are injected after load, so the browser could not honour a #hash in
+    // the URL by itself. Jump once the cover and this list have rendered above
+    // the article, then once more after the article's 0.6s fade-up and font
+    // swaps have settled (unless the reader has scrolled in between).
+    const hash = decodeURIComponent(window.location.hash.slice(1));
+    const timers: number[] = [];
+    if (hash) {
+      let landedAt = -1;
+      const jump = () => {
+        document
+          .getElementById(hash)
+          ?.scrollIntoView({ behavior: "instant", block: "start" });
+        landedAt = window.scrollY;
+      };
+      timers.push(window.setTimeout(jump, 150));
+      timers.push(
+        window.setTimeout(() => {
+          if (window.scrollY === landedAt) jump();
+        }, 800)
+      );
+    }
+    const clearTimers = () => timers.forEach((t) => window.clearTimeout(t));
+
+    if (collected.length < 2) return clearTimers;
     setHeadings(collected);
 
-    // Mount point for the inline (mobile/tablet) TOC at the top of the article.
     const el = document.createElement("div");
     el.setAttribute("data-toc-inline", "");
     article.insertBefore(el, article.firstChild);
     setMount(el);
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible[0]) setActiveId(visible[0].target.id);
-      },
-      { rootMargin: "-88px 0px -70% 0px", threshold: 0 }
-    );
-    collected.forEach((h) => {
-      const node = document.getElementById(h.id);
-      if (node) observer.observe(node);
-    });
-
     return () => {
-      observer.disconnect();
+      clearTimers();
       el.remove();
     };
   }, [pathname]);
 
-  if (headings.length < 2) return null;
+  if (!mount || headings.length < 2) return null;
+
+  const t = LABELS[lang];
 
   const handleClick = (e: React.MouseEvent, id: string) => {
-    e.preventDefault();
     const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-      setActiveId(id);
-    }
+    if (!el) return;
+    e.preventDefault();
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    history.replaceState(null, "", `#${id}`);
   };
 
-  const list = (
-    <ul className="flex flex-col gap-1 text-sm">
-      {headings.map((h) => (
-        <li key={h.id} className={h.level === 3 ? "ml-3" : ""}>
-          <a
-            href={`#${h.id}`}
-            onClick={(e) => handleClick(e, h.id)}
-            className={`block py-1 leading-snug transition-colors border-l-2 pl-3 ${
-              activeId === h.id
-                ? "border-[#C81FD4] text-[#C81FD4]"
-                : "border-[var(--border)] text-[var(--text-dim)] hover:text-[var(--text)] hover:border-[var(--border)]"
-            } ${h.level === 3 ? "text-[13px]" : ""}`}
-          >
-            {h.text}
-          </a>
-        </li>
-      ))}
-    </ul>
-  );
-
-  return (
-    <>
-      {/* Desktop: sticky sidebar in the right gutter beside centered content */}
-      <nav
-        aria-label="Table of contents"
-        className="hidden xl:block fixed top-24 w-56 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2"
-        style={{ left: "calc(50% + 25rem)" }}
+  return createPortal(
+    <nav aria-label={t.title} className="fnl-toc not-prose mb-10">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+        aria-controls="fnl-toc-list"
+        className="fnl-toc-toggle"
       >
-        <p className="text-xs font-semibold uppercase tracking-wider text-[var(--text-dim2)] mb-3">
-          On this page
-        </p>
-        {list}
-      </nav>
-
-      {/* Mobile / tablet: inline collapsible card at the top of the article */}
-      {mount &&
-        createPortal(
-          <nav
-            aria-label="Table of contents"
-            className="xl:hidden not-prose mb-8 rounded-2xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
-          >
-            <button
-              type="button"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              className="w-full flex items-center justify-between px-5 py-3.5 text-left"
-            >
-              <span className="flex items-center gap-2 text-sm font-semibold text-[var(--text)]">
-                <List className="w-4 h-4 text-[#C81FD4]" />
-                On this page
-              </span>
-              <ChevronDown
-                className={`w-4 h-4 text-[var(--text-dim)] transition-transform ${
-                  open ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-            {open && <div className="px-5 pb-4 pt-1">{list}</div>}
-          </nav>,
-          mount
-        )}
-    </>
+        <span className="fnl-toc-label">
+          <span className="fnl-toc-title">{t.title}</span>
+          <span className="fnl-toc-dot" aria-hidden="true">·</span>
+          <span className="fnl-toc-count">{t.count(headings.length)}</span>
+        </span>
+        <ChevronDown
+          aria-hidden="true"
+          className="fnl-toc-chevron"
+          data-open={open ? "true" : undefined}
+        />
+      </button>
+      {open && (
+        <ol id="fnl-toc-list" className="fnl-toc-list">
+          {headings.map((h, i) => (
+            <li key={h.id}>
+              <a href={`#${h.id}`} onClick={(e) => handleClick(e, h.id)}>
+                <span className="fnl-toc-num" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span>{h.text}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      )}
+    </nav>,
+    mount
   );
 }

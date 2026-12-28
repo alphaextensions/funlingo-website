@@ -488,7 +488,7 @@ export default function LanguageReactorAlternativesContent() {
                 and AI grammar explanations across all major streaming platforms.
               </p>
               <a
-                href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+                href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -592,7 +592,7 @@ export default function LanguageReactorAlternativesContent() {
                 pronunciation, and get AI grammar help &mdash; all completely free.
               </p>
               <a
-                href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en"
+                href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
               >

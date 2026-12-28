@@ -410,7 +410,7 @@ export default function YoutubeSubtitleDownloadZhContent() {
 
           <div className="text-center py-8 px-6 rounded-2xl bg-[rgba(200,31,212,0.05)] border border-[#C81FD4]/20 mb-12">
             <p className="text-lg text-[var(--text)] mb-6">不再需要手动下载字幕 —— 用Funlingo在YouTube上直接显示双语字幕，完全免费！</p>
-            <a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en" target="_blank" rel="noopener noreferrer" className="no-underline">
+            <a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en" target="_blank" rel="noopener noreferrer" className="no-underline">
               <Button className="bg-[linear-gradient(135deg,#9A1C8E_0%,#C81FD4_100%)] h-12 px-8 rounded-full hover:scale-105 transition-transform duration-300 text-base shadow-lg shadow-purple-500/20">免费安装 Funlingo</Button>
             </a>
           </div>
@@ -439,7 +439,7 @@ export default function YoutubeSubtitleDownloadZhContent() {
               </div>
               <div>
                 <strong className="text-[var(--text)] block mb-2">如何获取YouTube视频的中英双语字幕？</strong>
-                <p className="text-sm text-[var(--text-dim)] mb-0">最简单的方法是使用<a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en" className="text-[#C81FD4] hover:underline" target="_blank" rel="noopener noreferrer">Funlingo</a>Chrome扩展，安装后自动在YouTube上同时显示中英双语字幕。如果你需要下载双语字幕文件，可以使用yt-dlp分别下载中文和英文字幕（<code className="text-[#C81FD4]">--sub-lang &quot;zh-Hans,en&quot;</code>），然后使用字幕编辑工具合并。</p>
+                <p className="text-sm text-[var(--text-dim)] mb-0">最简单的方法是使用<a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en" className="text-[#C81FD4] hover:underline" target="_blank" rel="noopener noreferrer">Funlingo</a>Chrome扩展，安装后自动在YouTube上同时显示中英双语字幕。如果你需要下载双语字幕文件，可以使用yt-dlp分别下载中文和英文字幕（<code className="text-[#C81FD4]">--sub-lang &quot;zh-Hans,en&quot;</code>），然后使用字幕编辑工具合并。</p>
               </div>
             </div>
           </div>
@@ -448,7 +448,7 @@ export default function YoutubeSubtitleDownloadZhContent() {
           <div className="mt-20 text-center py-12 px-6 rounded-2xl bg-[rgba(200,31,212,0.05)] border border-[#C81FD4]/20">
             <h2 className="text-3xl font-bold text-[var(--text)] mb-4">告别手动下载字幕</h2>
             <p className="text-lg text-[var(--text-dim)] mb-8 max-w-xl mx-auto">Funlingo为YouTube、Netflix和Prime Video提供免费实时双语字幕，内置点击查词和词汇本功能，让看视频变成高效的语言学习体验。</p>
-            <a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?authuser=3&hl=en" target="_blank" rel="noopener noreferrer" className="no-underline">
+            <a href="https://chromewebstore.google.com/detail/funlingo-dual-subtitles-f/gjdpaicenfffjkgofmcjikilokigkonj?hl=en" target="_blank" rel="noopener noreferrer" className="no-underline">
               <Button className="bg-[linear-gradient(135deg,#9A1C8E_0%,#C81FD4_100%)] h-14 px-10 rounded-full hover:scale-105 transition-transform duration-300 text-lg shadow-lg shadow-purple-500/20">免费安装 Funlingo <ArrowRight className="ml-2 w-5 h-5" /></Button>
             </a>
           </div>
