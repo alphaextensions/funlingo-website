@@ -7,7 +7,13 @@
 // videos of 2026-12).
 // The Funlingo extension (src/platforms/youtube/transcript/storedCaptions.js)
 // reads tracks/<youtube code>.json, translations/<funlingo code>.json and
-// index.json; file names are lowercase.
+// index.json, or all of them at once from bundle.json; file names are
+// lowercase.
+// The Egypt landing video (qDu-OyKGC_E), every Funlingo language, 2026-12-29:
+//   node scripts/stored-captions/split.mjs qDu-OyKGC_E-captions.json qDu-OyKGC_E-topup-1228.json
+//     qDu-OyKGC_E-topup2-1228.json qDu-OyKGC_E-topup3-1228.json qDu-OyKGC_E-funlingo-1229.json --drop id
+// (the last run holds the 9 languages YouTube cannot translate into: an ast ckb
+// ia nn rm sh tw wa).
 
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -79,9 +85,19 @@ const translations = Object.entries(collected.translations).map(([code, entry]) 
 );
 if (!tracks.includes(fileName(rootLanguage))) throw new Error(`no ${rootLanguage} track`);
 
-writeFileSync(
-  path.join(dir, "index.json"),
-  JSON.stringify({ videoId, generatedAt, rootLanguage, tracks: tracks.sort(), translations: translations.sort() }),
-);
+const index = { videoId, generatedAt, rootLanguage, tracks: tracks.sort(), translations: translations.sort() };
+writeFileSync(path.join(dir, "index.json"), JSON.stringify(index));
+
+// The whole store in one file, which the extension's background fetches on
+// install and keeps (src/background/storedCaptionBundle.js), so the landing
+// video's captions wait on no request: { videoId, generatedAt, files: {
+// "index.json": …, "tracks/en.json": …, "translations/hi.json": … } }.
+const files = { "index.json": index };
+for (const folder of ["tracks", "translations"]) {
+  for (const code of folder === "tracks" ? tracks : translations) {
+    files[`${folder}/${code}.json`] = JSON.parse(readFileSync(path.join(dir, folder, `${code}.json`), "utf8"));
+  }
+}
+writeFileSync(path.join(dir, "bundle.json"), JSON.stringify({ videoId, generatedAt, files }));
 console.log(`${videoId}: ${tracks.length} tracks, ${translations.length} translations${dropped.length ? `; left out ${dropped.join(", ")}` : ""}`);
 if (collected.failures.length) console.log(`not collected: ${collected.failures.join(", ")}`);
