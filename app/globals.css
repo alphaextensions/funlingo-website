@@ -1242,23 +1242,29 @@ html {
   color: var(--pink);
 }
 .fnl-installcard-demo {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
   gap: 3px;
-  height: 74px;
+  aspect-ratio: 3 / 2;
   padding: 0 8px 9px;
   border-radius: 10px;
-  background:
-    radial-gradient(120% 90% at 30% 0%, rgba(200, 31, 212, .35), transparent 60%),
-    linear-gradient(160deg, #2a1640, #0f0817);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+  background: #2a1640;
+}
+.fnl-installcard-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 .fnl-installcard-sub {
+  position: relative;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(0, 0, 0, .55);
+  background: rgba(0, 0, 0, .68);
   font-size: 11.5px;
   font-weight: 600;
   line-height: 1.35;
@@ -1297,7 +1303,6 @@ html {
 @media (min-width: 1440px) {
   .fnl-installcard { width: 256px; padding: 16px; }
   .fnl-installcard-kicker { font-size: 12px; }
-  .fnl-installcard-demo { height: 88px; }
   .fnl-installcard-sub { font-size: 14px; padding: 2px 8px; }
   .fnl-installcard-line { font-size: 16px; }
   .fnl-installcard-btn { font-size: 14.5px; padding: 11px 8px; }

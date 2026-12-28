@@ -3,6 +3,7 @@
 import * as React from "react";
 import { usePathname } from "next/navigation";
 import { STORE_URL, GoogleGlyph } from "@/app/_components/cta";
+import InstallCardScene from "./InstallCardScene";
 import { blogLocale, postSlug, type BlogLocale } from "./blogLocale";
 
 const COPY: Record<
@@ -112,6 +113,7 @@ export default function InstallCard() {
     >
       <p className="fnl-installcard-kicker">{t.kicker}</p>
       <div className="fnl-installcard-demo" aria-hidden="true">
+        <InstallCardScene />
         <span className="fnl-installcard-sub">{t.demo[0]}</span>
         <span className="fnl-installcard-sub fnl-installcard-sub--tr">{t.demo[1]}</span>
       </div>
