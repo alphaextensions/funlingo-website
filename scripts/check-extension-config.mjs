@@ -118,6 +118,7 @@ export function checkExtensionConfig(config, { captionsDir }) {
     if (typeof qg.holdoutShare !== "number" || !(qg.holdoutShare >= 0 && qg.holdoutShare <= 0.5)) {
       errors.push("quickGuess.holdoutShare must be a number from 0 to 0.5");
     }
+    if (typeof qg.test === "string" && qg.test === landing?.test) errors.push("quickGuess.test must differ from landingVideo.test");
   }
 
   return errors;

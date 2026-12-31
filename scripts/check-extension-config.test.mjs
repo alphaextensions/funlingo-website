@@ -85,6 +85,12 @@ test("holdoutShare above 0.5 is refused", () => {
   assert.ok(has(errorsOf(c), "holdoutShare"));
 });
 
+test("the same test id for both experiments is refused", () => {
+  const c = shipped();
+  c.quickGuess.test = c.landingVideo.test;
+  assert.ok(has(errorsOf(c), "must differ"));
+});
+
 test("a duplicate arm is refused", () => {
   const c = shipped();
   c.landingVideo.variants = [
