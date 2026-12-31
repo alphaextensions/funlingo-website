@@ -7,6 +7,14 @@
         { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" },
         { "key": "X-Robots-Tag", "value": "noindex" }
       ]
+    },
+    {
+      "source": "/config/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate, s-maxage=60" },
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
     }
   ],
   "redirects": [

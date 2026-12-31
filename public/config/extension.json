@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "2026-12-31.1",
+  "landingVideo": {
+    "test": "landing-video",
+    "variants": [
+      { "arm": "egypt", "videoId": "qDu-OyKGC_E", "share": 1 }
+    ]
+  },
+  "storedCaptions": {
+    "videoIds": ["qDu-OyKGC_E", "sgCGHBek1To", "TZ7KZYUVYCw"],
+    "storeOnlyVideoIds": ["qDu-OyKGC_E"]
+  },
+  "quickGuess": {
+    "test": "quick-guess-holdout",
+    "running": true,
+    "holdoutShare": 0.1
+  }
+}
